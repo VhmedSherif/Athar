@@ -1,0 +1,89 @@
+{
+  "project": "Athar | أثر (@athar.yaqeen)",
+  "timezone": "Africa/Cairo",
+  "daily_publish_time": "20:00:00+02:00",
+  "daily_story_time": "20:55:00+02:00",
+  "last_type": "quran",
+  "total_published": 8,
+  "completed_ids": [
+    "hadith_heart_polish",
+    "hadith_repeated_sin_bukhari7507",
+    "hadith_quran_rabee3_qalbi",
+    "quran_010_057_058",
+    "hadith_khulawat_tihama",
+    "quran_039_053_053",
+    "hadith_umm_salama_muslim918",
+    "quran_002_155_157"
+  ],
+  "history": [
+    {
+      "date": "2026-12-12",
+      "id": "hadith_heart_polish",
+      "type": "hadith",
+      "title": "صقل القلب وباب التوبة",
+      "instagram_url": "https://www.instagram.com/reel/Dg1QSeWuo0R/",
+      "youtube_url": "https://www.youtube.com/watch?v=ljlN6lh26Ic"
+    },
+    {
+      "date": "2026-12-13",
+      "id": "hadith_repeated_sin_bukhari7507",
+      "type": "hadith",
+      "title": "كيف تتوب من ذنب تعود إليه كل مرة",
+      "instagram_url": "https://www.instagram.com/reel/Dg30ctAgnKX/",
+      "youtube_url": "https://www.youtube.com/watch?v=uI__4Xvq-Yg"
+    },
+    {
+      "date": "2026-12-14",
+      "id": "hadith_quran_rabee3_qalbi",
+      "type": "hadith",
+      "title": "ما معنى أن تجعل القرآن ربيع قلبي",
+      "instagram_url": "https://www.instagram.com/reel/Dg6ZPm3yrRx/",
+      "youtube_url": "https://www.youtube.com/watch?v=5OJowaOAtvs"
+    },
+    {
+      "date": "2026-12-15",
+      "id": "quran_010_057_058",
+      "type": "quran",
+      "title": "شفاء الصدور وربيع القلوب - سورة يونس (57 - 58)",
+      "instagram_url": "https://www.instagram.com/reel/Dg8-DJ5hEAT/",
+      "youtube_url": "https://www.youtube.com/watch?v=aSBflsPHw9w",
+      "tiktok_url": "https://www.tiktok.com/@athar.yaqeen/video/7719593081708006674"
+    },
+    {
+      "date": "2026-12-16",
+      "id": "hadith_khulawat_tihama",
+      "type": "hadith",
+      "title": "ما المقصود بذنوب الخلوات في حديث جبال تهامة",
+      "instagram_url": "https://www.instagram.com/reel/DhBNF6kB1kz/",
+      "youtube_url": "https://www.youtube.com/watch?v=m29IuCh3aIQ",
+      "tiktok_url": "https://www.tiktok.com/@athar.yaqeen/video/7719963977421196562"
+    },
+    {
+      "date": "2026-12-17",
+      "id": "quran_039_053_053",
+      "type": "quran",
+      "title": "نداء الرحمة بعد ذنب الخلوة - سورة الزمر (53)",
+      "instagram_url": "https://www.instagram.com/reel/DhDx7yVCPpe/",
+      "youtube_url": "https://www.youtube.com/watch?v=glY580A6aJ0",
+      "tiktok_url": "https://www.tiktok.com/@athar.yaqeen/video/7720334918651317511"
+    },
+    {
+      "date": "2026-12-18",
+      "id": "hadith_umm_salama_muslim918",
+      "type": "hadith",
+      "title": "دعاء الفقد وعوض الله المستحيل - قصة أم سلمة",
+      "instagram_url": "https://www.instagram.com/reel/DhGWqYahW8b/",
+      "youtube_url": "https://www.youtube.com/watch?v=fve3naGHlPY",
+      "tiktok_url": "https://www.tiktok.com/@athar.yaqeen/video/7720706163356028167"
+    },
+    {
+      "date": "2026-12-19",
+      "id": "quran_002_155_157",
+      "type": "quran",
+      "title": "وبشر الصابرين - سورة البقرة (155 - 157)",
+      "instagram_url": "https://www.instagram.com/reel/DhI7WYzPxOZ/",
+      "youtube_url": "https://www.youtube.com/watch?v=zrvq9pipNCk",
+      "tiktok_url": "https://www.tiktok.com/@athar.yaqeen/video/7721076896103992596"
+    }
+  ]
+}

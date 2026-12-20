@@ -1,0 +1,9 @@
+{
+  "name": "athar-autonomous-engine",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Autonomous 3D Islamic Motion & Qur'an Recitation Publisher for Athar (@athar.yaqeen)",
+  "dependencies": {
+    "playwright": "^1.50.1"
+  }
+}

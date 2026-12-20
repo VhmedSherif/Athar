@@ -1,0 +1,96 @@
+name: Athar Daily Autonomous Publisher
+
+on:
+  schedule:
+    # Runs daily at 16:45 UTC (18:45 Cairo Time), scheduling tonight's video for exact 20:00 Cairo + 20:55 Story
+    - cron: '45 16 * * *'
+  workflow_dispatch:
+    inputs:
+      render_only:
+        description: 'Test render only without publishing to Zernio'
+        required: false
+        default: 'false'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: athar-daily-publish
+  cancel-in-progress: false
+
+jobs:
+  produce-and-schedule:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Cache Faster-Whisper & Playwright Browsers
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/huggingface
+            ~/.cache/ms-playwright
+          key: athar-media-cache-${{ runner.os }}-v1
+
+      - name: Install Python & Node Dependencies
+        run: |
+          pip install -r requirements.txt
+          npm install
+          npx playwright install --with-deps chromium
+
+      - name: Produce, Render (3D + 1080p60) & Schedule Daily Athar Episode
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          ZERNIO_TIKTOK_API_KEY: ${{ secrets.ZERNIO_TIKTOK_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          WHISPER_MODEL: medium
+        run: |
+          if [ "${{ github.event.inputs.render_only }}" = "true" ]; then
+            python3 src/run_daily.py --render-only
+          else
+            python3 src/run_daily.py
+          fi
+
+      - name: Upload Rendered Video & Cover Artifact (7-day inspection archive)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: athar-daily-episode-${{ github.run_number }}
+          path: work_run/deliverables/
+          retention-days: 7
+          if-no-files-found: ignore
+
+      - name: Auto-Commit Ledger & Heartbeat (Prevents GitHub 60-Day Cron Cutoff)
+        if: success() && github.event.inputs.render_only != 'true'
+        run: |
+          git config user.name "athar-autonomous-bot"
+          git config user.email "actions@github.com"
+          git add ledger/published_ledger.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(athar): auto-log daily published episode [$(date -u +'%Y-%m-%d')]"
+            git push
+          fi
