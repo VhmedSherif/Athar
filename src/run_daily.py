@@ -33,6 +33,8 @@ def render_episode_assets(ep_type: str, ep: dict, reel_dir: str, beats: list[str
         cite=cite,
         chip=ep.get("chip", ""),
         is_quran=is_quran,
+        theme=ep.get("theme", "guidance"),
+        ep_id=ep.get("id", ""),
     )
     with open(os.path.join(reel_dir, "story.json"), "w", encoding="utf-8") as f:
         json.dump(story, f, ensure_ascii=False, indent=2)
