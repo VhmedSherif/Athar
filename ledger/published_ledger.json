@@ -4,7 +4,7 @@
   "daily_publish_time": "20:00:00+02:00",
   "daily_story_time": "20:55:00+02:00",
   "last_type": "quran",
-  "total_published": 8,
+  "total_published": 9,
   "completed_ids": [
     "hadith_heart_polish",
     "hadith_repeated_sin_bukhari7507",
@@ -13,7 +13,8 @@
     "hadith_khulawat_tihama",
     "quran_039_053_053",
     "hadith_umm_salama_muslim918",
-    "quran_002_155_157"
+    "quran_002_155_157",
+    "quran_003_133_135"
   ],
   "history": [
     {
@@ -84,6 +85,17 @@
       "instagram_url": "https://www.instagram.com/reel/DhI7WYzPxOZ/",
       "youtube_url": "https://www.youtube.com/watch?v=zrvq9pipNCk",
       "tiktok_url": "https://www.tiktok.com/@athar.yaqeen/video/7721076896103992596"
+    },
+    {
+      "date": "2026-12-20",
+      "id": "quran_003_133_135",
+      "type": "quran",
+      "title": "وسارعوا إلى مغفرة من ربكم - سورة آل عمران",
+      "scheduled_for": "2026-12-20T22:35:35.809931+02:00",
+      "ig_yt_post_id": "6b283af2878870c28bd7e64f",
+      "story_post_id": "6b283af53563faf630401bc9",
+      "tiktok_post_id": "6b283afe6ee3b3633f72eb75"
     }
-  ]
+  ],
+  "last_heartbeat_cairo": "2026-12-20T22:31:02.549183+02:00"
 }
