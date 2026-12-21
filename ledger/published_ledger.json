@@ -4,7 +4,7 @@
   "daily_publish_time": "20:00:00+02:00",
   "daily_story_time": "20:55:00+02:00",
   "last_type": "quran",
-  "total_published": 9,
+  "total_published": 10,
   "completed_ids": [
     "hadith_heart_polish",
     "hadith_repeated_sin_bukhari7507",
@@ -14,7 +14,8 @@
     "quran_039_053_053",
     "hadith_umm_salama_muslim918",
     "quran_002_155_157",
-    "quran_003_133_135"
+    "quran_003_133_135",
+    "quran_094_001_008"
   ],
   "history": [
     {
@@ -95,7 +96,17 @@
       "ig_yt_post_id": "6b283af2878870c28bd7e64f",
       "story_post_id": "6b283af53563faf630401bc9",
       "tiktok_post_id": "6b283afe6ee3b3633f72eb75"
+    },
+    {
+      "date": "2026-12-22",
+      "id": "quran_094_001_008",
+      "type": "quran",
+      "title": "فإن مع العسر يسرا - سورة الشرح كاملة",
+      "scheduled_for": "2026-12-22T20:00:00+02:00",
+      "ig_yt_post_id": "6b29b47d1299a937a48c00a6",
+      "story_post_id": "6b29b480e558ad96ebac053c",
+      "tiktok_post_id": "6b29b4889e3745e6d931e606"
     }
   ],
-  "last_heartbeat_cairo": "2026-12-20T22:31:02.549183+02:00"
+  "last_heartbeat_cairo": "2026-12-22T01:21:47.843279+02:00"
 }
