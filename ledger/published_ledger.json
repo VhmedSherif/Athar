@@ -3,8 +3,8 @@
   "timezone": "Africa/Cairo",
   "daily_publish_time": "20:00:00+02:00",
   "daily_story_time": "20:55:00+02:00",
-  "last_type": "quran",
-  "total_published": 10,
+  "last_type": "hadith",
+  "total_published": 11,
   "completed_ids": [
     "hadith_heart_polish",
     "hadith_repeated_sin_bukhari7507",
@@ -15,7 +15,8 @@
     "hadith_umm_salama_muslim918",
     "quran_002_155_157",
     "quran_003_133_135",
-    "quran_094_001_008"
+    "quran_094_001_008",
+    "hadith_two_rakahs_tawbah"
   ],
   "history": [
     {
@@ -106,7 +107,17 @@
       "ig_yt_post_id": "6b29b47d1299a937a48c00a6",
       "story_post_id": "6b29b480e558ad96ebac053c",
       "tiktok_post_id": "6b29b4889e3745e6d931e606"
+    },
+    {
+      "date": "2026-12-23",
+      "id": "hadith_two_rakahs_tawbah",
+      "type": "hadith",
+      "title": "ماذا تفعل فور الوقوع في الذنب؟ وصية ركعتي التوبة",
+      "scheduled_for": "2026-12-23T23:50:55.321591+02:00",
+      "ig_yt_post_id": "6b2c4119086c2924c7e470c1",
+      "story_post_id": "6b2c411c26625e169ab4b3d4",
+      "tiktok_post_id": "6b2c4124115bf217f38a2133"
     }
   ],
-  "last_heartbeat_cairo": "2026-12-22T23:48:34.851663+02:00"
+  "last_heartbeat_cairo": "2026-12-23T23:46:15.991712+02:00"
 }
