@@ -3,8 +3,8 @@
   "timezone": "Africa/Cairo",
   "daily_publish_time": "20:00:00+02:00",
   "daily_story_time": "20:55:00+02:00",
-  "last_type": "hadith",
-  "total_published": 11,
+  "last_type": "quran",
+  "total_published": 12,
   "completed_ids": [
     "hadith_heart_polish",
     "hadith_repeated_sin_bukhari7507",
@@ -16,7 +16,8 @@
     "quran_002_155_157",
     "quran_003_133_135",
     "quran_094_001_008",
-    "hadith_two_rakahs_tawbah"
+    "hadith_two_rakahs_tawbah",
+    "quran_093_001_008"
   ],
   "history": [
     {
@@ -117,7 +118,17 @@
       "ig_yt_post_id": "6b2c4119086c2924c7e470c1",
       "story_post_id": "6b2c411c26625e169ab4b3d4",
       "tiktok_post_id": "6b2c4124115bf217f38a2133"
+    },
+    {
+      "date": "2026-12-24",
+      "id": "quran_093_001_008",
+      "type": "quran",
+      "title": "ما ودعك ربك وما قلى - سورة الضحى",
+      "scheduled_for": "2026-12-24T23:47:56.492042+02:00",
+      "ig_yt_post_id": "6b2d91ed3ac17b185f30b42b",
+      "story_post_id": "6b2d91f1565da8e590b54a6a",
+      "tiktok_post_id": "6b2d91f7d759edd2652b2891"
     }
   ],
-  "last_heartbeat_cairo": "2026-12-23T23:46:15.991712+02:00"
+  "last_heartbeat_cairo": "2026-12-24T23:43:24.466809+02:00"
 }
