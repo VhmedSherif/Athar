@@ -2,8 +2,8 @@ name: Athar Daily Autonomous Publisher
 
 on:
   schedule:
-    # Runs daily at 16:45 UTC (18:45 Cairo Time), scheduling tonight's video for exact 20:00 Cairo + 20:55 Story
-    - cron: '45 16 * * *'
+    # Runs daily at 10:00 UTC (12:00 Cairo Time), scheduling tonight's video for exact 20:00 Cairo + 20:55 Story
+    - cron: '0 10 * * *'
   workflow_dispatch:
     inputs:
       render_only:
