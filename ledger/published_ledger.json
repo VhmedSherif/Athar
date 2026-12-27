@@ -3,8 +3,8 @@
   "timezone": "Africa/Cairo",
   "daily_publish_time": "20:00:00+02:00",
   "daily_story_time": "20:55:00+02:00",
-  "last_type": "quran",
-  "total_published": 14,
+  "last_type": "hadith",
+  "total_published": 15,
   "completed_ids": [
     "hadith_heart_polish",
     "hadith_repeated_sin_bukhari7507",
@@ -19,7 +19,8 @@
     "hadith_two_rakahs_tawbah",
     "quran_093_001_008",
     "hadith_tarfat_ayn",
-    "quran_002_186_186"
+    "quran_002_186_186",
+    "hadith_adwamuha_bukhari6464"
   ],
   "history": [
     {
@@ -150,7 +151,17 @@
       "ig_yt_post_id": "6b2fe72bba8532dbc62c8e18",
       "story_post_id": "6b2fe72e81e37bd57c5dddc1",
       "tiktok_post_id": "6b2fe737087f839adaeba07f"
+    },
+    {
+      "date": "2026-12-27",
+      "id": "hadith_adwamuha_bukhari6464",
+      "type": "hadith",
+      "title": "علاج الفتور في العبادة - أحب الأعمال إلى الله أدومها وإن قل",
+      "scheduled_for": "2026-12-27T20:00:00+02:00",
+      "ig_yt_post_id": "6b3143ce1da9eb1ce1ac45e7",
+      "story_post_id": "6b3143d21122bb36960ea67b",
+      "tiktok_post_id": "6b3143db560d34f4ead3b052"
     }
   ],
-  "last_heartbeat_cairo": "2026-12-26T18:11:39.916851+02:00"
+  "last_heartbeat_cairo": "2026-12-27T18:59:10.355970+02:00"
 }
