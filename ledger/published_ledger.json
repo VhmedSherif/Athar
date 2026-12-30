@@ -3,8 +3,8 @@
   "timezone": "Africa/Cairo",
   "daily_publish_time": "20:00:00+02:00",
   "daily_story_time": "20:55:00+02:00",
-  "last_type": "hadith",
-  "total_published": 17,
+  "last_type": "quran",
+  "total_published": 18,
   "completed_ids": [
     "hadith_heart_polish",
     "hadith_repeated_sin_bukhari7507",
@@ -22,7 +22,8 @@
     "quran_002_186_186",
     "hadith_adwamuha_bukhari6464",
     "quran_051_050_051",
-    "hadith_husn_zann_bukhari7405"
+    "hadith_husn_zann_bukhari7405",
+    "quran_009_118_118"
   ],
   "history": [
     {
@@ -183,7 +184,17 @@
       "ig_yt_post_id": "6b33f426ecea076084656955",
       "story_post_id": "6b33f42bc84428e2b3b44266",
       "tiktok_post_id": "6b33f43454fc65c2df5e52d5"
+    },
+    {
+      "date": "2026-12-30",
+      "id": "quran_009_118_118",
+      "type": "quran",
+      "title": "ثم تاب عليهم ليتوبوا - سورة التوبة (118)",
+      "scheduled_for": "2026-12-30T22:58:50.734829+02:00",
+      "ig_yt_post_id": "6b356f647160a1918071a7db",
+      "story_post_id": "6b356f68cf0edcbc9cbb25a7",
+      "tiktok_post_id": "6b356f6e711e16393458843e"
     }
   ],
-  "last_heartbeat_cairo": "2026-12-29T19:56:10.364941+02:00"
+  "last_heartbeat_cairo": "2026-12-30T22:54:11.733441+02:00"
 }
