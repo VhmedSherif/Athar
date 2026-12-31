@@ -3,8 +3,8 @@
   "timezone": "Africa/Cairo",
   "daily_publish_time": "20:00:00+02:00",
   "daily_story_time": "20:55:00+02:00",
-  "last_type": "quran",
-  "total_published": 18,
+  "last_type": "hadith",
+  "total_published": 19,
   "completed_ids": [
     "hadith_heart_polish",
     "hadith_repeated_sin_bukhari7507",
@@ -23,7 +23,8 @@
     "hadith_adwamuha_bukhari6464",
     "quran_051_050_051",
     "hadith_husn_zann_bukhari7405",
-    "quran_009_118_118"
+    "quran_009_118_118",
+    "hadith_silent_fatigue_bukhari5641"
   ],
   "history": [
     {
@@ -194,7 +195,17 @@
       "ig_yt_post_id": "6b356f647160a1918071a7db",
       "story_post_id": "6b356f68cf0edcbc9cbb25a7",
       "tiktok_post_id": "6b356f6e711e16393458843e"
+    },
+    {
+      "date": "2026-12-31",
+      "id": "hadith_silent_fatigue_bukhari5641",
+      "type": "hadith",
+      "title": "كفارة التعب الصامت والهم الذي لا يعلمه أحد",
+      "scheduled_for": "2026-12-31T20:00:00+02:00",
+      "ig_yt_post_id": "6b36961f83e9d0c1c6f7b290",
+      "story_post_id": "6b369624c98ab2e03108a61c",
+      "tiktok_post_id": "6b36962c37e0ee7048e7d8c2"
     }
   ],
-  "last_heartbeat_cairo": "2026-12-30T22:54:11.733441+02:00"
+  "last_heartbeat_cairo": "2026-12-31T19:51:45.684174+02:00"
 }
