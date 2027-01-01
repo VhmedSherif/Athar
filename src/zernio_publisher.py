@@ -119,7 +119,7 @@ def schedule_all_platforms(
         "timezone": "Africa/Cairo",
         "platforms": [
             {"platform": "instagram", "accountId": ig_id, "platformOptions": {"shareToFeed": True, "thumbnailUrl": cov_w1}},
-            {"platform": "youtube", "accountId": yt_id, "platformOptions": {"title": yt_title[:95], "visibility": "public"}},
+            {"platform": "youtube", "accountId": yt_id, "platformOptions": {"title": yt_title[:95], "visibility": "public", "thumbnailUrl": cov_w1, "madeForKids": False, "categoryId": "27", "defaultLanguage": "ar", "defaultAudioLanguage": "ar"}},
         ],
     }
     res_ig_yt = validate_and_post(reel_payload, w1_key, f"athar-{ep_id}-igyt")
