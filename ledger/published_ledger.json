@@ -3,8 +3,8 @@
   "timezone": "Africa/Cairo",
   "daily_publish_time": "20:00:00+02:00",
   "daily_story_time": "20:55:00+02:00",
-  "last_type": "hadith",
-  "total_published": 19,
+  "last_type": "quran",
+  "total_published": 20,
   "completed_ids": [
     "hadith_heart_polish",
     "hadith_repeated_sin_bukhari7507",
@@ -24,7 +24,8 @@
     "quran_051_050_051",
     "hadith_husn_zann_bukhari7405",
     "quran_009_118_118",
-    "hadith_silent_fatigue_bukhari5641"
+    "hadith_silent_fatigue_bukhari5641",
+    "quran_065_002_003"
   ],
   "history": [
     {
@@ -205,7 +206,17 @@
       "ig_yt_post_id": "6b36961f83e9d0c1c6f7b290",
       "story_post_id": "6b369624c98ab2e03108a61c",
       "tiktok_post_id": "6b36962c37e0ee7048e7d8c2"
+    },
+    {
+      "date": "2027-01-01",
+      "id": "quran_065_002_003",
+      "type": "quran",
+      "title": "ومن يتق الله يجعل له مخرجا - سورة الطلاق",
+      "scheduled_for": "2027-01-01T22:44:09.756141+02:00",
+      "ig_yt_post_id": "6b380ef37d87849c33ba961a",
+      "story_post_id": "6b380ef63b7b2d287ba7d96c",
+      "tiktok_post_id": "6b380efcf4e69d0134dc51a5"
     }
   ],
-  "last_heartbeat_cairo": "2026-12-31T19:51:45.684174+02:00"
+  "last_heartbeat_cairo": "2027-01-01T22:39:29.876170+02:00"
 }
